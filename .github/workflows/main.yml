@@ -9,3 +9,13 @@ jobs:
     steps:
       - name: print welcome
         run: echo "welcome"
+
+      - name: checkout repo
+        uses: actions/checkout@v7.1.0
+
+      - name: list file
+        run: ls
+        
+        
+        
+        
