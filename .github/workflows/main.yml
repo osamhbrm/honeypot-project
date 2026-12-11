@@ -1,5 +1,4 @@
 name: ci_action
-
 on:
   push:
     branches:
