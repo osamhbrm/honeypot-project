@@ -4,7 +4,10 @@ on:
   push:
     branches:
       - main
-  pull_request: 
+  pull_request:
+permissions:
+  contents: read
+  id-token: write 
 jobs:
   checkoutAndBuild:
     runs-on: ubuntu-latest
